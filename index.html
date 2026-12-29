@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>한컷숙소뷰 — 탁 트인 전망 한 컷으로 고르는 국내 숙소</title>
+  <meta name="description" content="한컷숙소뷰는 탁 트인 전망 한 컷으로 국내 숙소를 짧게 소개하는 유튜브 쇼츠 채널입니다. 소개한 숙소의 공식 홈페이지와 요금·운영시간 정리를 한 페이지에 모았습니다." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="한컷숙소뷰 — 탁 트인 전망 한 컷으로 고르는 국내 숙소" />
+  <meta property="og:description" content="온천·스파·리조트, 한 컷으로 고르는 국내 숙소. 소개한 숙소의 공식 홈페이지와 요금·운영시간 정리를 모았습니다." />
+  <meta name="theme-color" content="#2b8ca8" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "한컷숙소뷰",
+    "description": "탁 트인 전망 한 컷으로 고르는 국내 숙소 큐레이션",
+    "inLanguage": "ko"
+  }
+  </script>
+
+  <style>
+    :root {
+      --ink: #18333c;
+      --sub: #4a6670;
+      --bg: #f4f9fb;
+      --card: #ffffff;
+      --line: #dcebf0;
+      --accent: #1d7f99;
+      --accent-soft: #e3f4f9;
+      --warm: #fff3d9;
+      --radius: 20px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, "Malgun Gothic", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 680px; margin: 0 auto; padding: 0 18px 48px; }
+
+    header.hero {
+      background: linear-gradient(160deg, #d9f1fa 0%, #eef8fb 46%, #fff5e2 100%);
+      padding: 46px 18px 34px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero .window { font-size: 44px; line-height: 1; margin-bottom: 10px; }
+    .hero h1 { margin: 0; font-size: 34px; letter-spacing: -0.5px; }
+    .hero p.tag {
+      margin: 10px auto 0; max-width: 440px;
+      font-size: 16px; color: var(--sub);
+    }
+    .hero .cta {
+      display: inline-block; margin-top: 20px;
+      background: var(--accent); color: #fff;
+      font-weight: 700; font-size: 15px;
+      padding: 12px 22px; border-radius: 999px;
+      box-shadow: 0 6px 16px rgba(29,127,153,.25);
+    }
+    .hero .cta:active { transform: translateY(1px); }
+
+    .section-head {
+      margin: 34px 4px 12px;
+      display: flex; align-items: baseline; justify-content: space-between;
+    }
+    .section-head h2 { margin: 0; font-size: 20px; letter-spacing: -0.3px; }
+    .section-head span { font-size: 13px; color: var(--sub); }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px 20px 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 4px 18px rgba(24,51,60,.05);
+    }
+    .card .no {
+      display: inline-block;
+      font-size: 12px; font-weight: 800; letter-spacing: .5px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px; border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .card h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: -0.4px; }
+    .card .place { margin: 0 0 10px; font-size: 13.5px; color: var(--sub); }
+    .card ul { margin: 0 0 14px; padding: 0; list-style: none; }
+    .card li {
+      position: relative; padding-left: 16px; margin: 4px 0;
+      font-size: 14.5px;
+    }
+    .card li::before {
+      content: ""; position: absolute; left: 2px; top: .62em;
+      width: 5px; height: 5px; border-radius: 50%; background: #7fc3d5;
+    }
+    .btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 14px; font-weight: 700;
+      padding: 10px 14px; border-radius: 12px;
+    }
+    .btn.primary { background: var(--accent); color: #fff; }
+    .btn.ghost { background: var(--warm); color: #7a5412; }
+    .btn.disabled { background: #eef1f3; color: #93a2a9; font-weight: 600; }
+
+    .notice {
+      margin-top: 22px; padding: 16px 18px;
+      background: #fff; border: 1px dashed #c8dde5; border-radius: 16px;
+      font-size: 12.5px; color: var(--sub);
+    }
+    .notice p { margin: 4px 0; }
+
+    footer {
+      margin-top: 28px; text-align: center;
+      font-size: 12px; color: #7d939c;
+    }
+
+    @media (min-width: 560px) {
+      .hero h1 { font-size: 40px; }
+      .card h3 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="window" aria-hidden="true">🪟</div>
+    <h1>한컷숙소뷰</h1>
+    <p class="tag">탁 트인 전망 한 컷으로 고르는 국내 숙소.<br />온천·스파·리조트 소식을 30초 안에 정리해요.</p>
+    <a class="cta" href="https://www.youtube.com/results?search_query=%ED%95%9C%EC%BB%B7%EC%88%99%EC%86%8C%EB%B7%B0" target="_blank" rel="noopener">▶ YouTube에서 한컷숙소뷰 보기</a>
+  </header>
+
+  <main class="wrap">
+    <div class="section-head">
+      <h2>한 컷으로 소개한 숙소</h2>
+      <span>1호 · 2호 · 3호</span>
+    </div>
+
+    <!-- 1호 -->
+    <article class="card" id="no1">
+      <span class="no">1호</span>
+      <h3>울진 덕구온천호텔&amp;콘도</h3>
+      <p class="place">경상북도 울진군 북면 덕구온천로 924</p>
+      <ul>
+        <li>데우지도, 섞지도 않은 42.4℃ 국내 유일 자연용출 온천</li>
+        <li>대온천장 11,000원 · 숙박객 6,500원</li>
+        <li>12/24~1/2 최성수기 구간은 조기 마감 주의</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn primary" href="https://www.dukgu.com" target="_blank" rel="noopener">공식 홈페이지 바로가기 →</a>
+        <!-- VIDEO_1: 영상 링크를 받으면 여기에 '영상 보기' 버튼 추가 -->
+      </div>
+    </article>
+
+    <!-- 2호 -->
+    <article class="card" id="no2">
+      <span class="no">2호</span>
+      <h3>제천 포레스트 리솜 해브나인 스파</h3>
+      <p class="place">충청북도 제천시 백운면 금봉로 365</p>
+      <ul>
+        <li>해발 500m 숲속 노천 인피니티풀 &amp; 바위 스톤스파</li>
+        <li>정상가 대인 60,000원 → 투숙객 30% 할인 42,000원</li>
+        <li>주말 나이트 스파(토·일) 35,000원 · 체크인 전 입장하면 당일 재입장 불가</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn primary" href="https://www.resom.co.kr/forest/theme/have9.asp?tab=1" target="_blank" rel="noopener">공식 홈페이지 바로가기 →</a>
+        <!-- VIDEO_2: 영상 링크를 받으면 여기에 '영상 보기' 버튼 추가 -->
+      </div>
+    </article>
+
+    <!-- 3호 -->
+    <article class="card" id="no3">
+      <span class="no">3호</span>
+      <h3>이천 테르메덴 풀&amp;스파</h3>
+      <p class="place">경기도 이천시 모가면 사실로 984</p>
+      <ul>
+        <li>2026.12.01~2027.03.01 겨울 하이시즌 운영</li>
+        <li>종일권 대인 55,000원 / 오후권(14시~) 29,000원 → 50% 할인 시 종일권 27,500원</li>
+        <li>12/24·28~31은 평일도 주말 시간표 · 파이어배스 불꽃 토·일·연휴 17시</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn primary" href="https://www.termeden.com/" target="_blank" rel="noopener">공식 홈페이지 바로가기 →</a>
+        <!-- VIDEO_3: 영상 링크를 받으면 여기에 '영상 보기' 버튼 추가 -->
+      </div>
+    </article>
+
+    <div class="notice">
+      <p>※ 영상 속 풍경은 실제 숙소 사진이 아닌 <strong>AI 무드 연출 예시</strong>입니다.</p>
+      <p>※ 요금·운영시간은 2026년 12월 확인 기준이며, 시즌·현장 상황에 따라 달라질 수 있어요. 방문 전 공식 홈페이지에서 꼭 확인하세요.</p>
+      <p>※ 이 페이지의 링크는 각 숙소의 공식 홈페이지로 연결됩니다.</p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 한컷숙소뷰 · 마지막 업데이트 2026.12.29
+  </footer>
+</body>
+</html>
